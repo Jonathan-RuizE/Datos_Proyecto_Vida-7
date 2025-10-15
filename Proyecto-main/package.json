@@ -1,0 +1,40 @@
+{
+  "name": "proyecto",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fab-pato05/Proyecto.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fab-pato05/Proyecto/issues"
+  },
+  "homepage": "https://github.com/fab-pato05/Proyecto#readme",
+  "dependencies": {
+    "@capacitor/core": "^7.4.3",
+    "@tensorflow/tfjs": "^4.22.0",
+    "@vladmandic/face-api": "^1.7.15",
+    "canvas": "^3.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jimp": "^1.6.0",
+    "multer": "^2.0.2",
+    "pg": "^8.16.3",
+    "tesseract.js": "^6.0.1"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "electron": "^38.2.2",
+    "electron-packager": "^17.1.2"
+  }
+}
